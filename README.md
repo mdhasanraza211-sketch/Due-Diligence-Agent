@@ -115,4 +115,4 @@ This is an interesting result worth calling out. The reasoning text explicitly s
 
 ---
 
-*Built by [Shubham Gupta](https://github.com/shubhamgupta407) · [LinkedIn](https://www.linkedin.com/in/shubhamgupta407)*
+
