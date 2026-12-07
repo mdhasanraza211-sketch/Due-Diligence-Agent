@@ -8,10 +8,12 @@ export async function decisionNode(state: AgentStateType): Promise<Partial<Agent
 
   // Initialize Groq. Llama 3.1 8b or 70b are great for reasoning.
   const llm = new ChatGroq({
-    apiKey: process.env.GROQ_API_KEY,
-    model: "openai/gpt-oss-20b",
-    temperature: 0.2, // Keep it relatively deterministic
-  }).withStructuredOutput(
+  apiKey: process.env.GROQ_API_KEY,
+  model: "openai/gpt-oss-20b",
+  temperature: 0.2,
+  maxTokens: 4096,
+  reasoningEffort: "low",
+}).withStructuredOutput(
     {
       type: "object",
       properties: {
